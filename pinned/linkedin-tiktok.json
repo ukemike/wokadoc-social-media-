@@ -1,0 +1,109 @@
+{
+  "name": "WokaDoc pinned posts",
+  "dates": "Monday 14 December 2026",
+  "timezone": "Africa/Lagos, UTC+01:00",
+  "note": "Every dueAt already includes the +01:00 Lagos offset. Use the text exactly as written. These posts are pinned by hand after they go live.",
+  "posts": [
+    {
+      "id": "pinned-1-linkedin",
+      "day": "Monday 14 December",
+      "platform": "linkedin",
+      "dueAt": "2026-12-14T10:00:00+01:00",
+      "text": "Many e-signature apps are priced in dollars. At about ₦1,390 to the dollar, a $15 monthly plan costs around ₦20,800 a month, for 5 documents.\n\nWokaDoc is built for Nigeria: a free plan with 5 documents a month, and Growth at ₦2,450 a month for 30 documents, paid in Naira through Paystack. Upload a document or let AI draft it (read it, then send), ask AI to explain it in plain English, and send one link. Signers tap it and sign on any phone, with no app or account. You see who has signed, and everyone gets the signed PDF.\n\nStart free at www.wokadoc.com\n\n#ESignature #SmallBusiness #Nigeria #LegalTech",
+      "firstComment": "https://www.wokadoc.com/?utm_source=linkedin&utm_medium=social&utm_campaign=pinned",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin1-4x5.mp4"
+        }
+      ],
+      "pinAfterPosting": "Pin this post to the top of the LinkedIn page."
+    },
+    {
+      "id": "pinned-3-tiktok",
+      "day": "Monday 14 December",
+      "platform": "tiktok",
+      "dueAt": "2026-12-14T12:30:00+01:00",
+      "text": "Still paying for a PDF app? 💸 22 free PDF tools on your phone. Save this! #pdf #productivity #smallbusiness #lagos #wokadoc",
+      "isAiGenerated": true,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin3-reel.mp4"
+        }
+      ],
+      "pinAfterPosting": "Pin first (it ends up third)."
+    },
+    {
+      "id": "pinned-2-tiktok",
+      "day": "Monday 14 December",
+      "platform": "tiktok",
+      "dueAt": "2026-12-14T12:35:00+01:00",
+      "text": "Paying in dollars to get a document signed? 💸 7 reasons to switch to WokaDoc. Save this! #esignature #smallbusiness #lagos #naijatiktok #wokadoc",
+      "isAiGenerated": false,
+      "media": [
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-1.jpg",
+          "altText": "Slide 1 of 9: 7 reasons to switch to WokaDoc"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-2.jpg",
+          "altText": "Slide 2 of 9: 7 reasons to switch to WokaDoc"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-3.jpg",
+          "altText": "Slide 3 of 9: 7 reasons to switch to WokaDoc"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-4.jpg",
+          "altText": "Slide 4 of 9: 7 reasons to switch to WokaDoc"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-5.jpg",
+          "altText": "Slide 5 of 9: 7 reasons to switch to WokaDoc"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-6.jpg",
+          "altText": "Slide 6 of 9: 7 reasons to switch to WokaDoc"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-7.jpg",
+          "altText": "Slide 7 of 9: 7 reasons to switch to WokaDoc"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-8.jpg",
+          "altText": "Slide 8 of 9: 7 reasons to switch to WokaDoc"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin2-tiktok-9.jpg",
+          "altText": "Slide 9 of 9: 7 reasons to switch to WokaDoc"
+        }
+      ],
+      "pinAfterPosting": "Pin second."
+    },
+    {
+      "id": "pinned-1-tiktok",
+      "day": "Monday 14 December",
+      "platform": "tiktok",
+      "dueAt": "2026-12-14T12:40:00+01:00",
+      "text": "Still paying for e-signatures in dollars? 💸 WokaDoc is ₦2,450 a month, paid in Naira. Start free! #esignature #smallbusiness #lagos #naijatiktok #wokadoc",
+      "isAiGenerated": true,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/23ec395f0a5a9593aa1b002c5036e04174045bfc/pinned/pin1-reel.mp4"
+        }
+      ],
+      "pinAfterPosting": "Pin last (it ends up first)."
+    }
+  ]
+}
