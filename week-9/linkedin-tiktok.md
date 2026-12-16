@@ -14,13 +14,13 @@ Free to start, with 5 documents a month. www.wokadoc.com
 
 First comment: https://www.wokadoc.com/features/ai-drafting?utm_source=linkedin&utm_medium=social&utm_campaign=week9
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/thu-4x5.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/thu-4x5.mp4
 
 ## Thursday 17 December: Tiktok at 12:30 PM
 
 "Show me where it's written" 😶 Get the rent in writing before January. #tenant #landlord #lagos #naijatiktok #wokadoc
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/thu-reel.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/thu-reel.mp4
 
 ## Friday 18 December: Linkedin at 10:00 AM
 
@@ -34,13 +34,13 @@ Free to start, with 5 documents a month. www.wokadoc.com
 
 First comment: https://www.wokadoc.com/features/e-signatures?utm_source=linkedin&utm_medium=social&utm_campaign=week9
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/fri-4x5.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/fri-4x5.mp4
 
 ## Friday 18 December: Tiktok at 12:30 PM
 
 Print, sign, scan, chase 😩 or one link. Who wins? #hr #hiring #officetok #lagos #wokadoc
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/fri-reel.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/fri-reel.mp4
 
 ## Saturday 19 December: Linkedin at 10:00 AM
 
@@ -54,13 +54,13 @@ Free to start, with 5 documents a month. www.wokadoc.com
 
 First comment: https://www.wokadoc.com/features/e-signatures?utm_source=linkedin&utm_medium=social&utm_campaign=week9
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sat-4x5.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sat-4x5.mp4
 
 ## Saturday 19 December: Tiktok at 12:30 PM
 
 POV: "I'll sign after Christmas" 🙃 Send the link now. #freelancer #contracts #lagos #naijatiktok #wokadoc
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sat-reel.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sat-reel.mp4
 
 ## Sunday 20 December: Linkedin at 10:00 AM
 
@@ -78,13 +78,13 @@ WokaDoc's Free plan covers 5 documents a month, and signers need no app or accou
 
 First comment: https://www.wokadoc.com/?utm_source=linkedin&utm_medium=social&utm_campaign=week9
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sun-carousel.pdf
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sun-carousel.pdf
 
 ## Sunday 20 December: Tiktok at 12:30 PM
 
 5 documents to sign before the holidays 📌 Save this! #smallbusiness #lagos #naijatiktok #contracts #wokadoc
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sun-tiktok-1.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sun-tiktok-2.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sun-tiktok-3.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sun-tiktok-4.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sun-tiktok-5.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sun-tiktok-6.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/sun-tiktok-7.jpg
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sun-tiktok-1.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sun-tiktok-2.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sun-tiktok-3.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sun-tiktok-4.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sun-tiktok-5.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sun-tiktok-6.jpg, https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/sun-tiktok-7.jpg
 
 ## Monday 21 December: Linkedin at 10:00 AM
 
@@ -98,13 +98,13 @@ Free to start, with 5 documents a month. www.wokadoc.com
 
 First comment: https://www.wokadoc.com/features/ai-drafting?utm_source=linkedin&utm_medium=social&utm_campaign=week9
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/mon-4x5.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/mon-4x5.mp4
 
 ## Monday 21 December: Tiktok at 12:30 PM
 
 Paid half and they said "Saturday?" 😬 Get it in writing. #eventplanner #caterer #lagos #naijatiktok #wokadoc
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/mon-reel.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/mon-reel.mp4
 
 ## Tuesday 22 December: Linkedin at 10:00 AM
 
@@ -118,10 +118,10 @@ www.wokadoc.com
 
 First comment: https://www.wokadoc.com/features/ask-ai?utm_source=linkedin&utm_medium=social&utm_campaign=week9
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/tue-4x5.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/tue-4x5.mp4
 
 ## Tuesday 22 December: Tiktok at 12:30 PM
 
 POV: you read page 4 after signing 😳 Ask first. #contracts #smallbusiness #lagos #naijatiktok #wokadoc
 
-Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/main/week-9/tue-reel.mp4
+Media: https://raw.githubusercontent.com/ukemike/wokadoc-social-media-/2ccb337eca500701631bff42a8d64323ecfbeb76/week-9/tue-reel.mp4
